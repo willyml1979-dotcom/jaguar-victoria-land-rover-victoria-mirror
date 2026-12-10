@@ -1,10 +1,18 @@
 {
   "dealership": "Jaguar Victoria Land Rover Victoria",
-  "generated_at": "2026-12-10T00:53:16",
-  "vehicle_count": 88,
+  "generated_at": "2026-12-10T01:00:30",
+  "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Land Rover2027 Discovery Mild Hybrid Landmark",
+      "vin": "SALR14EU0V2530769",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/c3dfb15e3a3f.html",
+      "condition": "new",
+      "price": 95240.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "2012  RANGE ROVER SPORT",
       "vin": "SALSK2D48CA719175",
@@ -282,7 +290,7 @@
       "make": "Defender",
       "model": "110 S",
       "condition": "new",
-      "price": 97730.0,
+      "price": 92730.0,
       "price_currency": "CAD"
     },
     {
@@ -326,7 +334,7 @@
       "make": "Defender",
       "model": "110 X-Dynamic SE",
       "condition": "new",
-      "price": 105380.0,
+      "price": 115462.0,
       "price_currency": "CAD"
     },
     {
@@ -337,7 +345,7 @@
       "make": "Defender",
       "model": "110 S",
       "condition": "new",
-      "price": 96580.0,
+      "price": 100580.0,
       "price_currency": "CAD"
     },
     {
@@ -649,17 +657,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Range Rover SE SWB",
-      "vin": "SALKP9FU8TA376133",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/81c0bb07d251.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover SE SWB",
-      "condition": "new",
-      "price": 155510.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Range Rover Sport S",
       "vin": "SAL1J9EU6TA657684",
       "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/4f66831e77e3.html",
@@ -711,7 +708,7 @@
       "make": "Range",
       "model": "Rover SE SWB",
       "condition": "new",
-      "price": 153415.0,
+      "price": 159019.0,
       "price_currency": "CAD"
     },
     {
@@ -733,7 +730,7 @@
       "make": "Range",
       "model": "Rover SE SWB",
       "condition": "new",
-      "price": 152860.0,
+      "price": 149860.0,
       "price_currency": "CAD"
     },
     {
@@ -770,14 +767,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Defender 110 X",
-      "vin": "SALEX7EU7V2682451",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/dc3121d06fa7.html",
+      "name": "2027 Defender 110 X-Dynamic SE",
+      "vin": "SALE27EUXV2689876",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/eb264c016d24.html",
       "year": 2027,
       "make": "Defender",
-      "model": "110 X",
+      "model": "110 X-Dynamic SE",
       "condition": "new",
-      "price": 121280.0,
+      "price": 107130.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 110 X-Dynamic SE",
+      "vin": "SALE2EEU6V2690866",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/d1ad6fb83b95.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "110 X-Dynamic SE",
+      "condition": "new",
+      "price": 113870.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 110 S",
+      "vin": "SALEJ7FU7V2697760",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/a66635c54181.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "110 S",
+      "condition": "new",
+      "price": 93130.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 130 X-Dynamic SE",
+      "vin": "SALE2FEU7V2697833",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/001e9f35faa7.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "130 X-Dynamic SE",
+      "condition": "new",
+      "price": 115840.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 110 Vertex",
+      "vin": "SALEM7EU9V2692617",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/8dd4e32eb977.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "110 Vertex",
+      "condition": "new",
+      "price": 121180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 110 X-Dynamic SE",
+      "vin": "SALE27EU8V2693313",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/641bcef40fb5.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "110 X-Dynamic SE",
+      "condition": "new",
+      "price": 105560.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Defender 110 Vertex",
+      "vin": "SALEM7EUXV2692948",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/bed0189f1f09.html",
+      "year": 2027,
+      "make": "Defender",
+      "model": "110 Vertex",
+      "condition": "new",
+      "price": 119180.0,
       "price_currency": "CAD"
     },
     {
@@ -788,7 +851,7 @@
       "make": "Range",
       "model": "Rover Sport Mild Hybrid Dynamic SE",
       "condition": "new",
-      "price": 125590.0,
+      "price": 135440.0,
       "price_currency": "CAD"
     },
     {
@@ -913,14 +976,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Range Rover Plug-in Hybrid SE",
-      "vin": "SALKP9F45VA404098",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/9822f0cd9d56.html",
+      "name": "2027 Range Rover Sport Plug-in Hybrid Dynamic SE",
+      "vin": "SAL1L9E48VA686987",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/b0d7fe65d07f.html",
       "year": 2027,
       "make": "Range",
-      "model": "Rover Plug-in Hybrid SE",
+      "model": "Rover Sport Plug-in Hybrid Dynamic SE",
       "condition": "new",
-      "price": 175925.0,
+      "price": 137645.0,
       "price_currency": "CAD"
     },
     {
@@ -954,6 +1017,28 @@
       "model": "Rover Mild Hybrid SE SWB",
       "condition": "new",
       "price": 172925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Range Rover Mild Hybrid SE 7-Seat LWB",
+      "vin": "SALKPBFU6VA406515",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/f459b01d9022.html",
+      "year": 2027,
+      "make": "Range",
+      "model": "Rover Mild Hybrid SE 7-Seat LWB",
+      "condition": "new",
+      "price": 153365.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Range Rover Mild Hybrid SE 7-Seat LWB",
+      "vin": "SALKPBE95VA405823",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/new/186c8b62a995.html",
+      "year": 2027,
+      "make": "Range",
+      "model": "Rover Mild Hybrid SE 7-Seat LWB",
+      "condition": "new",
+      "price": 181765.0,
       "price_currency": "CAD"
     },
     {
