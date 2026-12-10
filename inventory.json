@@ -1,7 +1,7 @@
 {
   "dealership": "Jaguar Victoria Land Rover Victoria",
-  "generated_at": "2026-11-18T14:18:59",
-  "vehicle_count": 92,
+  "generated_at": "2026-12-10T00:53:16",
+  "vehicle_count": 88,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,29 +13,7 @@
       "make": "RANGE",
       "model": "ROVER SPORT",
       "condition": "used",
-      "price": 15888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 Audi SQ5",
-      "vin": "WA1CGAFPXEA107975",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/358bc58283ee.html",
-      "year": 2014,
-      "make": "Audi",
-      "model": "SQ5",
-      "condition": "used",
-      "price": 14998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Jeep GRAND CHEROKEE",
-      "vin": "1C4RJFBG9FC874758",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/4b8dc83dc889.html",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "GRAND CHEROKEE",
-      "condition": "used",
-      "price": 19998.0,
+      "price": 14598.0,
       "price_currency": "CAD"
     },
     {
@@ -50,14 +28,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 GMC SIERRA 1500",
-      "vin": "1GTU9CED6KZ293471",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/2eb2334f41c0.html",
-      "year": 2019,
-      "make": "GMC",
-      "model": "SIERRA 1500",
+      "name": "2016 Toyota HIGHLANDER",
+      "vin": "5TDDKRFH4GS319731",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/01446c710f73.html",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "HIGHLANDER",
       "condition": "used",
-      "price": 30500.0,
+      "price": 22998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 BMW 3 SERIES",
+      "vin": "WBA8D9C30HA005980",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/377734248929.html",
+      "year": 2017,
+      "make": "BMW",
+      "model": "3 SERIES",
+      "condition": "used",
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
@@ -111,18 +100,7 @@
       "make": "RANGE",
       "model": "ROVER",
       "condition": "used",
-      "price": 105998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 BMW 4 SERIES",
-      "vin": "WBA13AR03PCM46749",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/b4b8d5bcdad8.html",
-      "year": 2023,
-      "make": "BMW",
-      "model": "4 SERIES",
-      "condition": "used",
-      "price": 56998.0,
+      "price": 103998.0,
       "price_currency": "CAD"
     },
     {
@@ -132,7 +110,17 @@
       "year": 2023,
       "make": "DEFENDER",
       "condition": "used",
-      "price": 59998.0,
+      "price": 58888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023  DEFENDER",
+      "vin": "SALE27EU1P2224681",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/29a3815c79b8.html",
+      "year": 2023,
+      "make": "DEFENDER",
+      "condition": "used",
+      "price": 48888.0,
       "price_currency": "CAD"
     },
     {
@@ -143,7 +131,7 @@
       "make": "RANGE",
       "model": "ROVER",
       "condition": "used",
-      "price": 98888.0,
+      "price": 95900.0,
       "price_currency": "CAD"
     },
     {
@@ -158,14 +146,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023  RANGE ROVER",
-      "vin": "SALKP9E73PA080924",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/dd490a01e8d3.html",
-      "year": 2023,
-      "make": "RANGE",
-      "model": "ROVER",
+      "name": "2024 BMW X7",
+      "vin": "5UX23EM08R9S46762",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/4c87b6563e80.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X7",
       "condition": "used",
-      "price": 106998.0,
+      "price": 87998.0,
       "price_currency": "CAD"
     },
     {
@@ -180,45 +168,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024  RANGE ROVER SPORT",
-      "vin": "SAL1M9FU2RA420253",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/951360818c5b.html",
-      "year": 2024,
-      "make": "RANGE",
-      "model": "ROVER SPORT",
-      "condition": "used",
-      "price": 86998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024  RANGE ROVER SPORT",
-      "vin": "SAL1M9FU7RA194307",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/a0f8317f4d4b.html",
-      "year": 2024,
-      "make": "RANGE",
-      "model": "ROVER SPORT",
-      "condition": "used",
-      "price": 82998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025  DEFENDER",
       "vin": "SALE26EU9S2384701",
       "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/33f8059f5d56.html",
       "year": 2025,
       "make": "DEFENDER",
       "condition": "used",
-      "price": 77500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025  DEFENDER",
-      "vin": "SALE27EUXS2419333",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/f03735079660.html",
-      "year": 2025,
-      "make": "DEFENDER",
-      "condition": "used",
-      "price": 86998.0,
+      "price": 74998.0,
       "price_currency": "CAD"
     },
     {
@@ -233,17 +189,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Land Rover DISCOVERY",
-      "vin": "SALRL4EU5S2510135",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/2aae12e7f990.html",
-      "year": 2025,
-      "make": "Land",
-      "model": "Rover DISCOVERY",
-      "condition": "used",
-      "price": 62998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Land Rover DISCOVERY SPORT",
       "vin": "SALCL2FX9SH371417",
       "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/8d495e6e3db8.html",
@@ -255,17 +200,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Land Rover DISCOVERY SPORT",
-      "vin": "SALCL2FX0SH371595",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/e1703b5ddbaf.html",
-      "year": 2025,
-      "make": "Land",
-      "model": "Rover DISCOVERY SPORT",
-      "condition": "used",
-      "price": 47998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025  RANGE ROVER SPORT",
       "vin": "SAL1L9FU7SA423304",
       "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/b4b9f4fd1a7c.html",
@@ -273,7 +207,7 @@
       "make": "RANGE",
       "model": "ROVER SPORT",
       "condition": "used",
-      "price": 94888.0,
+      "price": 91888.0,
       "price_currency": "CAD"
     },
     {
@@ -295,6 +229,16 @@
       "make": "DEFENDER",
       "condition": "used",
       "price": 107500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026  DEFENDER",
+      "vin": "SALEJ7EX4T2521323",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/765e89789d54.html",
+      "year": 2026,
+      "make": "DEFENDER",
+      "condition": "used",
+      "price": 67998.0,
       "price_currency": "CAD"
     },
     {
@@ -438,6 +382,17 @@
       "model": "110 X-Dynamic SE",
       "condition": "new",
       "price": 108140.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford EXPEDITION",
+      "vin": "1FMJK1MG7TEA12306",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/0a2a3fdccca3.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "EXPEDITION",
+      "condition": "used",
+      "price": 92998.0,
       "price_currency": "CAD"
     },
     {
@@ -811,7 +766,7 @@
       "make": "Volvo",
       "model": "XC90 PLUG-IN HYBRID",
       "condition": "used",
-      "price": 77500.0,
+      "price": 76998.0,
       "price_currency": "CAD"
     },
     {
