@@ -1,6 +1,6 @@
 {
   "dealership": "Jaguar Victoria Land Rover Victoria",
-  "generated_at": "2026-12-10T01:00:30",
+  "generated_at": "2026-12-10T23:55:46",
   "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -154,6 +154,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023  RANGE ROVER EVOQUE",
+      "vin": "SALZW2FX9PH177981",
+      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/370ac5da320d.html",
+      "year": 2023,
+      "make": "RANGE",
+      "model": "ROVER EVOQUE",
+      "condition": "used",
+      "price": 37998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 BMW X7",
       "vin": "5UX23EM08R9S46762",
       "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/4c87b6563e80.html",
@@ -226,7 +237,7 @@
       "make": "RANGE",
       "model": "ROVER SPORT",
       "condition": "used",
-      "price": 124998.0,
+      "price": 119998.0,
       "price_currency": "CAD"
     },
     {
@@ -411,18 +422,7 @@
       "make": "RANGE",
       "model": "ROVER VELAR",
       "condition": "used",
-      "price": 61998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026  RANGE ROVER VELAR",
-      "vin": "SALYL2EX3TA830166",
-      "url": "https://willyml1979-dotcom.github.io/jaguar-victoria-land-rover-victoria-mirror/used/e1f355f68b6c.html",
-      "year": 2026,
-      "make": "RANGE",
-      "model": "ROVER VELAR",
-      "condition": "used",
-      "price": 55498.0,
+      "price": 57998.0,
       "price_currency": "CAD"
     },
     {
