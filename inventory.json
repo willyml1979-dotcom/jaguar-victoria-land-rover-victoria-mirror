@@ -1,6 +1,6 @@
 {
   "dealership": "Jaguar Victoria Land Rover Victoria",
-  "generated_at": "2026-12-10T23:55:46",
+  "generated_at": "2026-12-11T00:04:40",
   "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -433,7 +433,7 @@
       "make": "Range",
       "model": "Rover Evoque S",
       "condition": "new",
-      "price": 64500.0,
+      "price": 59980.0,
       "price_currency": "CAD"
     },
     {
@@ -444,7 +444,7 @@
       "make": "Range",
       "model": "Rover Velar Dynamic SE",
       "condition": "new",
-      "price": 78260.0,
+      "price": 69200.0,
       "price_currency": "CAD"
     },
     {
@@ -455,7 +455,7 @@
       "make": "Range",
       "model": "Rover Evoque S",
       "condition": "new",
-      "price": 69460.0,
+      "price": 59998.0,
       "price_currency": "CAD"
     },
     {
@@ -466,7 +466,7 @@
       "make": "Range",
       "model": "Rover Evoque S",
       "condition": "new",
-      "price": 68010.0,
+      "price": 59998.0,
       "price_currency": "CAD"
     },
     {
@@ -488,7 +488,7 @@
       "make": "Range",
       "model": "Rover Sport Dynamic SE",
       "condition": "new",
-      "price": 119810.0,
+      "price": 109980.0,
       "price_currency": "CAD"
     },
     {
@@ -950,7 +950,7 @@
       "make": "Range",
       "model": "Rover Sport Mild Hybrid Dynamic SE",
       "condition": "new",
-      "price": 119005.0,
+      "price": 122005.0,
       "price_currency": "CAD"
     },
     {
